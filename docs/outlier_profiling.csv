@@ -1,0 +1,10 @@
+table_name,column_name,lower_bound,upper_bound,outlier_count,outlier_percentage
+olist_order_items_dataset,price,-102.6,277.4,8427,7.48
+olist_order_items_dataset,freight_value,0.98,33.25,12134,10.77
+olist_order_payments_dataset,payment_value,-115.78,344.41,7981,7.68
+olist_order_payments_dataset,payment_installments,-3.5,8.5,6313,6.08
+olist_products_dataset,product_weight_g,-2100.0,4300.0,4551,13.81
+olist_products_dataset,product_length_cm,-12.0,68.0,1380,4.19
+olist_products_dataset,product_height_cm,-11.5,40.5,1892,5.74
+olist_products_dataset,product_width_cm,-7.5,52.5,912,2.77
+olist_products_dataset,product_photos_qty,-2.0,6.0,849,2.63

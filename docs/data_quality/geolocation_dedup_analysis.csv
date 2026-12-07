@@ -1,0 +1,6 @@
+metric,value
+raw_rows,1000163
+rows_after_exact_deduplication,738332
+removed_exact_duplicates,261831
+unique_zip_coordinate_records,720154
+rows_redundant_after_zip_coordinate_deduplication,18178

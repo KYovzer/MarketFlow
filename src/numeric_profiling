@@ -1,0 +1,61 @@
+
+from pathlib import Path
+import pandas as pd
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_PATH = PROJECT_ROOT / "data" / "raw"
+OUTPUT_PATH = PROJECT_ROOT / "docs"
+
+numeric_columns = {
+    "olist_order_items_dataset": [
+        "price",
+        "freight_value",
+    ],
+    "olist_order_payments_dataset": [
+        "payment_value",
+        "payment_installments",
+    ],
+    "olist_order_reviews_dataset": [
+        "review_score",
+    ],
+    "olist_products_dataset": [
+        "product_weight_g",
+        "product_length_cm",
+        "product_height_cm",
+        "product_width_cm",
+        "product_photos_qty",
+    ],
+}
+
+results = []
+
+for table_name, columns in numeric_columns.items():
+    df = pd.read_csv(DATA_PATH / f"{table_name}.csv")
+
+    for column in columns:
+        series = df[column].dropna()
+
+        results.append({
+            "table_name": table_name,
+            "column_name": column,
+            "count": int(series.count()),
+            "mean": round(series.mean(), 2),
+            "median": round(series.median(), 2),
+            "std": round(series.std(), 2),
+            "min": series.min(),
+            "q25": series.quantile(0.25),
+            "q75": series.quantile(0.75),
+            "max": series.max(),
+        })
+
+result_df = pd.DataFrame(results)
+
+result_df.to_csv(
+    OUTPUT_PATH / "numeric_profiling.csv",
+    index=False
+)
+
+print("\n========== NUMERIC PROFILING ==========")
+print(result_df.to_string(index=False))
+
+print("\nReport saved to docs/numeric_profiling.csv")

@@ -1,0 +1,11 @@
+table_name,column_name,count,mean,median,std,min,q25,q75,max
+olist_order_items_dataset,price,112650,120.65,74.99,183.63,0.85,39.9,134.9,6735.0
+olist_order_items_dataset,freight_value,112650,19.99,16.26,15.81,0.0,13.08,21.15,409.68
+olist_order_payments_dataset,payment_value,103886,154.1,100.0,217.49,0.0,56.79,171.8375,13664.08
+olist_order_payments_dataset,payment_installments,103886,2.85,1.0,2.69,0.0,1.0,4.0,24.0
+olist_order_reviews_dataset,review_score,99224,4.09,5.0,1.35,1.0,4.0,5.0,5.0
+olist_products_dataset,product_weight_g,32949,2276.47,700.0,4282.04,0.0,300.0,1900.0,40425.0
+olist_products_dataset,product_length_cm,32949,30.82,25.0,16.91,7.0,18.0,38.0,105.0
+olist_products_dataset,product_height_cm,32949,16.94,13.0,13.64,2.0,8.0,21.0,105.0
+olist_products_dataset,product_width_cm,32949,23.2,20.0,12.08,6.0,15.0,30.0,118.0
+olist_products_dataset,product_photos_qty,32341,2.19,1.0,1.74,1.0,1.0,3.0,20.0

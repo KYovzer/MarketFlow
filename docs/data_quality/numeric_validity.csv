@@ -1,0 +1,9 @@
+table,column,rule,invalid_rows,null_rows,description
+olist_order_items_dataset.csv,price,price <= 0,0,0,Product price should be greater than zero
+olist_order_items_dataset.csv,freight_value,freight_value < 0,0,0,Freight value should not be negative
+olist_order_payments_dataset.csv,payment_value,payment_value < 0,0,0,Payment value should not be negative
+olist_order_payments_dataset.csv,payment_installments,payment_installments < 0,0,0,Installments should not be negative
+olist_products_dataset.csv,product_weight_g,product_weight_g <= 0,4,2,Product weight should be greater than zero
+olist_products_dataset.csv,product_length_cm,product_length_cm <= 0,0,2,Product length should be greater than zero
+olist_products_dataset.csv,product_height_cm,product_height_cm <= 0,0,2,Product height should be greater than zero
+olist_products_dataset.csv,product_width_cm,product_width_cm <= 0,0,2,Product width should be greater than zero

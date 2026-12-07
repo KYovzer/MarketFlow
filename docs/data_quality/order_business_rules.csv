@@ -1,0 +1,7 @@
+rule_name,invalid_rows,description
+delivered_without_delivery_date,8,Delivered orders should have a customer delivery timestamp
+delivery_before_purchase,0,Customer delivery timestamp should not precede purchase timestamp
+carrier_date_before_purchase,166,Carrier handoff timestamp should not precede purchase timestamp
+customer_delivery_before_carrier,23,Customer delivery should not precede carrier handoff
+approval_before_purchase,0,Approval timestamp should not precede purchase timestamp
+delivery_after_estimated_date,7827,Customer delivery after estimated date (late delivery)

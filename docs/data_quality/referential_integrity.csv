@@ -1,0 +1,8 @@
+child_table,child_column,parent_table,parent_column,child_rows,null_fk_rows,orphan_rows,orphan_percentage,orphan_value_samples
+olist_orders_dataset,customer_id,olist_customers_dataset,customer_id,99441,0,0,0.0,
+olist_order_items_dataset,order_id,olist_orders_dataset,order_id,112650,0,0,0.0,
+olist_order_items_dataset,product_id,olist_products_dataset,product_id,112650,0,0,0.0,
+olist_order_items_dataset,seller_id,olist_sellers_dataset,seller_id,112650,0,0,0.0,
+olist_order_payments_dataset,order_id,olist_orders_dataset,order_id,103886,0,0,0.0,
+olist_order_reviews_dataset,order_id,olist_orders_dataset,order_id,99224,0,0,0.0,
+olist_products_dataset,product_category_name,product_category_name_translation,product_category_name,32951,610,13,0.04,pc_gamer; portateis_cozinha_e_preparadores_de_alimentos

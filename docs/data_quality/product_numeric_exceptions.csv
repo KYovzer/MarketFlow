@@ -1,0 +1,7 @@
+product_id,product_weight_g,product_length_cm,product_height_cm,product_width_cm,exception_type
+09ff539a621711667c43eba6a3bd8466,,,,,missing_or_nonpositive_characteristic
+81781c0fed9fe1ad6e8c81fca1e1cb08,0.0,30.0,25.0,30.0,missing_or_nonpositive_characteristic
+8038040ee2a71048d4bdbbdc985b69ab,0.0,30.0,25.0,30.0,missing_or_nonpositive_characteristic
+36ba42dd187055e1fbe943b2d11430ca,0.0,30.0,25.0,30.0,missing_or_nonpositive_characteristic
+5eb564652db742ff8f28759cd8d2652a,,,,,missing_or_nonpositive_characteristic
+e673e90efa65a5409ff4196c038bb5af,0.0,30.0,25.0,30.0,missing_or_nonpositive_characteristic

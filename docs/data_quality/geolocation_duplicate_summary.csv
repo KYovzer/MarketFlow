@@ -1,0 +1,7 @@
+metric,value
+total_rows,1000163.0
+exact_duplicate_rows,261831.0
+exact_duplicate_percentage,26.18
+unique_zip_prefixes,19015.0
+unique_coordinate_pairs,718463.0
+zip_prefixes_with_multiple_coordinates,17781.0
